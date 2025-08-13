@@ -52,6 +52,9 @@ In terms of development, we will use the following technologies:
 
 ### 3.2. Usability Requirements 
 - **US01** - The website should display interactive maps that clearly show the location of each point of interest, restaurant, and recommended activity.
+- **US02** - The web application should handle errors by providing clear and useful error messages.
+- **US03** - The web application must be consistent in all its typography, using the same font family and size hierarchy.
+- **US04** - The website should include essential information that is visible at a glance: estimated price, time required, average rating, and distance from the user's current location.
 ### 3.3. Logical Database Requirements
 
 
