@@ -1,10 +1,11 @@
 # 1. Introduction
 
 ### 1.1. Product Perspective
-
+#Akua is a web platform aimed at tourists who want to explore a city independently, in a personalized and optimized way. Our goal is to provide relevant information tailored to the user's interests, budget, and time, using artificial intelligence to generate tourist routes, site recommendations, activities, and cost estimates. Unlike traditional travel agencies, Akua puts total control in the hands of the traveler, allowing them to decide how to live their experience.
 
 
 ### 1.2. Product Functions
+#
 
 ### 1.3. User Characteristics
 
