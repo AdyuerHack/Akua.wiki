@@ -35,13 +35,13 @@
 The development of this project involves expenses associated with the use of APIs and Google Maps to obtain location data, distances, and estimated times. These costs will be determined by the number of requests made and the volume of data processed.
 
 In terms of development, we will use the following technologies:
--**Django**
+- **Django**
  https://docs.djangoproject.com/es/5.0/
--**HTML**
+- **HTML**
  https://developer.mozilla.org/es/docs/Web/HTML
--**CSS**
+- **CSS**
  https://developer.mozilla.org/es/docs/Web/CSS
--**JavaScript**
+- **JavaScript**
  https://developer.mozilla.org/es/docs/Web/JavaScript
 ---
 
