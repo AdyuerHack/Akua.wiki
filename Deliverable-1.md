@@ -5,8 +5,19 @@
 
 
 ### 1.2. Product Functions
-#
+-Enter location, travel dates, and budget.
 
+-Automatically generate personalized tourist routes with AI.
+
+-Recommendations for sites, activities, and restaurants based on interests and location.
+
+-Estimate total expenses per route or activity.
+
+-View optimized maps and distances.
+
+-Reviews and ratings from other travelers.
+
+-Include lesser-known places and events to promote more diverse tourism.
 ### 1.3. User Characteristics
 
 ### 1.4. Limitations
