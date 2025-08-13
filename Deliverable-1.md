@@ -62,7 +62,7 @@ In terms of development, we will use the following technologies:
 - **PF04** - The system must display the information on the page 24/7.
 
 ### 3.4. Constraints
-
+Akua is designed as an adaptable web platform, designed to offer an optimal experience on both desktop computers and mobile devices. The latest versions of selected technologies and libraries will be used, ensuring they are kept up to date to guarantee security, performance, and compatibility. We must also consider our own time and human resource limitations, which means prioritizing the product's key features: personalized route generation, integration with Google Maps, AI recommendations, and cost estimation. Secondary tasks will only be implemented once the main functionality is complete.
 
 ---
 
