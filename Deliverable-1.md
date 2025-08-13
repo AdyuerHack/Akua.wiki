@@ -52,10 +52,10 @@ In terms of development, we will use the following technologies:
 
 ### 3.2. Usability Requirements 
 
-## 3.3. Logical Database Requirements
+### 3.3. Logical Database Requirements
 
 
-## 3.4. Constraints
+### 3.4. Constraints
 
 
 ---
