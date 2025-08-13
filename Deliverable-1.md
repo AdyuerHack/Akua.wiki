@@ -51,7 +51,7 @@ In terms of development, we will use the following technologies:
 
 
 ### 3.2. Usability Requirements 
-
+- **US01** - The website should display interactive maps that clearly show the location of each point of interest, restaurant, and recommended activity.
 ### 3.3. Logical Database Requirements
 
 
