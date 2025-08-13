@@ -1,25 +1,25 @@
 # 1. Introduction
 
 ### 1.1. Product Perspective
-#Akua is a web platform aimed at tourists who want to explore a city independently, in a personalized and optimized way. Our goal is to provide relevant information tailored to the user's interests, budget, and time, using artificial intelligence to generate tourist routes, site recommendations, activities, and cost estimates. Unlike traditional travel agencies, Akua puts total control in the hands of the traveler, allowing them to decide how to live their experience.
+Akua is a web platform aimed at tourists who want to explore a city independently, in a personalized and optimized way. Our goal is to provide relevant information tailored to the user's interests, budget, and time, using artificial intelligence to generate tourist routes, site recommendations, activities, and cost estimates. Unlike traditional travel agencies, Akua puts total control in the hands of the traveler, allowing them to decide how to live their experience.
 
 
 ### 1.2. Product Functions
--Enter location, travel dates, and budget.
+- **Enter location, travel dates, and budget.**
 
--Automatically generate personalized tourist routes with AI.
+- **Automatically generate personalized tourist routes with AI.**
 
--Recommendations for sites, activities, and restaurants based on interests and location.
+- **Recommendations for sites, activities, and restaurants based on interests and location.**
 
--Estimate total expenses per route or activity.
+- **Estimate total expenses per route or activity.**
 
--View optimized maps and distances.
+- **View optimized maps and distances.**
 
 - **Reviews and ratings from other travelers.**
 
--Include lesser-known places and events to promote more diverse tourism.
+- **Include lesser-known places and events to promote more diverse tourism.**
 ### 1.3. User Characteristics
-#Our target audience is foreign tourists who want to explore Colombia independently, avoiding rigid and generic itineraries. They are expected to have basic knowledge of web browsing and the use of digital tools, as Akua will be designed to be intuitive and easy to use, even for those with little experience in online travel planning.
+Our target audience is foreign tourists who want to explore Colombia independently, avoiding rigid and generic itineraries. They are expected to have basic knowledge of web browsing and the use of digital tools, as Akua will be designed to be intuitive and easy to use, even for those with little experience in online travel planning.
 ### 1.4. Limitations
 - **Internet connectivity:** the platform will require a stable connection to display maps, generate routes, and access up-to-date information.
 
