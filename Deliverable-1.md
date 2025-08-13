@@ -56,7 +56,10 @@ In terms of development, we will use the following technologies:
 - **US03** - The web application must be consistent in all its typography, using the same font family and size hierarchy.
 - **US04** - The website should include essential information that is visible at a glance: estimated price, time required, average rating, and distance from the user's current location.
 ### 3.3. Logical Database Requirements
-
+- **PF01** - The website should load the main menu in less than 3 seconds.
+- **PF02** - If the user wants to generate a route, THEN the system should take less than 10 seconds to generate it.
+- **PF03** - The system must load the home page in less than 3 seconds after logging in.
+- **PF04** - The system must display the information on the page 24/7.
 
 ### 3.4. Constraints
 
