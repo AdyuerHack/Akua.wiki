@@ -19,9 +19,15 @@
 
 -Include lesser-known places and events to promote more diverse tourism.
 ### 1.3. User Characteristics
-
+#Our target audience is foreign tourists who want to explore Colombia independently, avoiding rigid and generic itineraries. They are expected to have basic knowledge of web browsing and the use of digital tools, as Akua will be designed to be intuitive and easy to use, even for those with little experience in online travel planning.
 ### 1.4. Limitations
+-Internet connectivity: the platform will require a stable connection to display maps, generate routes, and access up-to-date information.
 
+-Data availability: the accuracy of the recommendations will depend on the information available in the integrated sources.
+
+-User autonomy: the experience will depend on the tourist's willingness to follow or adapt the recommendations offered by the system.
+
+-Language: Initially, the product will be available in Spanish and English, with the possibility of expanding to other languages in the future.
 
 ---
 
