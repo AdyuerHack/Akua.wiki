@@ -56,10 +56,10 @@ In terms of development, we will use the following technologies:
 - **US03** - The web application must be consistent in all its typography, using the same font family and size hierarchy.
 - **US04** - The website should include essential information that is visible at a glance: estimated price, time required, average rating, and distance from the user's current location.
 ### 3.3. Logical Database Requirements
-- **PF01** - The website should load the main menu in less than 3 seconds.
-- **PF02** - If the user wants to generate a route, THEN the system should take less than 10 seconds to generate it.
-- **PF03** - The system must load the home page in less than 3 seconds after logging in.
-- **PF04** - The system must display the information on the page 24/7.
+- **DB01** - All user profiles in the database must have a unique username to ensure data integrity and avoid duplicate accounts.
+- **DB02** - The user entity must be related to the routes entity in a 1-to-many relationship, since a user can have up to 10 routes at a time.
+- **DB03** - Users will be able to access their saved routes, as they can consult them at any time.
+- **DB04** - Passwords stored in the database must be encrypted using encryption algorithms to protect confidential user information.
 
 ### 3.4. Constraints
 Akua is designed as an adaptable web platform, designed to offer an optimal experience on both desktop computers and mobile devices. The latest versions of selected technologies and libraries will be used, ensuring they are kept up to date to guarantee security, performance, and compatibility. We must also consider our own time and human resource limitations, which means prioritizing the product's key features: personalized route generation, integration with Google Maps, AI recommendations, and cost estimation. Secondary tasks will only be implemented once the main functionality is complete.
