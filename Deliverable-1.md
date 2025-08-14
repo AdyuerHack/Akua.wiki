@@ -48,7 +48,26 @@ In terms of development, we will use the following technologies:
 # 3. Specific Requirements
 
 ### 3.1. Functions
-
+- **FN01** - If the user is not registered, then the system must allow new users to register.
+- **FN02** - The web application should handle errors by providing clear and useful error messages.
+- **FN03** - The web application must be consistent in all its typography, using the same font family and size hierarchy.
+- **FN04** - The website should include essential information that is visible at a glance: estimated price, time required, average rating, and distance from the user's current location.
+- **FN05** - The website should display interactive maps that clearly show the location of each point of interest, restaurant, and recommended activity.
+- **FN06** - The web application should handle errors by providing clear and useful error messages.
+- **FN07** - The web application must be consistent in all its typography, using the same font family and size hierarchy.
+- **FN08** - The website should include essential information that is visible at a glance: estimated price, time required, average rating, and distance from the user's current location.
+- **FN09** - The website should display interactive maps that clearly show the location of each point of interest, restaurant, and recommended activity.
+- **FN10** - The web application should handle errors by providing clear and useful error messages.
+- **FN11** - The web application must be consistent in all its typography, using the same font family and size hierarchy.
+- **FN12** - The website should include essential information that is visible at a glance: estimated price, time required, average rating, and distance from the user's current location.
+- **FN13** - The website should display interactive maps that clearly show the location of each point of interest, restaurant, and recommended activity.
+- **FN14** - The web application should handle errors by providing clear and useful error messages.
+- **FN15** - The web application must be consistent in all its typography, using the same font family and size hierarchy.
+- **FN16** - The website should include essential information that is visible at a glance: estimated price, time required, average rating, and distance from the user's current location.
+- **FN17** - The website should display interactive maps that clearly show the location of each point of interest, restaurant, and recommended activity.
+- **FN18** - The web application should handle errors by providing clear and useful error messages.
+- **FN19** - The web application must be consistent in all its typography, using the same font family and size hierarchy.
+- **FN20** - The website should include essential information that is visible at a glance: estimated price, time required, average rating, and distance from the user's current location.
 
 ### 3.2. Usability Requirements 
 - **US01** - The website should display interactive maps that clearly show the location of each point of interest, restaurant, and recommended activity.
