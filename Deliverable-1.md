@@ -32,7 +32,9 @@ Our target audience is foreign tourists who want to explore Colombia independent
 ---
 
 # 2. References
-The development of this project involves expenses associated with the use of APIs and Google Maps to obtain location data, distances, and estimated times. These costs will be determined by the number of requests made and the volume of data processed.
+The development of this project involves expenses associated with the use of external APIs. In particular, the following will be used:
+- **An Artificial Intelligence API** to generate personalized recommendations for tourist sites, activities, and restaurants, as well as expense estimates based on the user's budget and preferences.
+- **Google Maps API ** to obtain accurate location data, calculate optimized routes, estimate distances and travel times.
 
 In terms of development, we will use the following technologies:
 - **Django**
