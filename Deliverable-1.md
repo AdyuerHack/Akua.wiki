@@ -48,7 +48,7 @@ In terms of development, we will use the following technologies:
 # 3. Specific Requirements
 
 ### 3.1. Functions
-- **FN01** - If the user is not registered, then the system must allow new users to register.
+- **FN01** - If the user is not registered, THEN the system must allow new users to register.
 - **FN02** - If the user attempts to register, THEN the system must require certain minimum criteria for registration. If these requirements are not met, the user will not be able to register.
 - **FN03** - If the user enters incorrect credentials during login, THEN the system should display an authentication error message.
 - **FN04** - If the user is logged in, THEN the system must allow the user to save custom routes.
