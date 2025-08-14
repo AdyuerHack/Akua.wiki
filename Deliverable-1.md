@@ -79,7 +79,7 @@ In terms of development, we will use the following technologies:
 - **DB02** - The user entity must be related to the routes entity in a 1-to-many relationship, since a user can have up to 10 routes at a time.
 - **DB03** - Users will be able to access their saved routes, as they can consult them at any time.
 - **DB04** - Passwords stored in the database must be encrypted using encryption algorithms to protect confidential user information.
-### 3.3. Performance requirements
+### 3.4. Performance requirements
 - **PF01** - The website should load the main menu in less than 3 seconds.
 - **PF02** - If the user wants to generate a route, THEN the system should take less than 10 seconds to generate it.
 - **PF03** - If there are more than 50 simultaneous users, the system must be able to support this without the response time exceeding 4 seconds.
