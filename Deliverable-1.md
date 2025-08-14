@@ -54,7 +54,7 @@ In terms of development, we will use the following technologies:
 - **FN04** - If the user is logged in, THEN the system must allow the user to save custom routes.
 - **FN05** - If the user is logged in, THEN the system should display sites of interest depending on the user's preferences.
 - **FN06** - If the user is logged in, THEN the system should allow the user to rate the sites they have visited.
-- **FN07** - TIf the user is logged in, THEN the system should allow users to select their preferences in terms of price range and places of interest.
+- **FN07** - If the user is logged in, THEN the system must allow them to log out at any time.
 - **FN08** - If the user is logged in, THEN the system should provide an AI tool that allows the user to plan their travel route using AI. The AI should provide information on routes, accommodation, and tourist attractions.
 - **FN09** - If the user performs a search, the system should filter sites by location, estimated price, type of activity, and ratings from other users.
 - **FN10** - If the user is logged in, THEN the system must allow travel routes to be modified at any time.
@@ -64,7 +64,7 @@ In terms of development, we will use the following technologies:
 - **FN14** - If the user is logged in, THEN the system should save their profile information.
 - **FN15** - If the user is logged in, THEN the system should allow other users to view their profile.
 - **FN16** - While the user is viewing a specific location, the system could display the most recent ratings for that location.
-- **FN17** - If the user is logged in, THEN the system must allow them to log out at any time.
+- **FN17** - If the user is logged in, THEN the system should allow users to select their preferences in terms of price range and places of interest.
 - **FN18** - If the user is logged in, THEN the system should allow the user to modify or delete their ratings for sites or activities.
 - **FN19** - If the user is logged in, THEN the system could allow the user to modify the ratings and information of tourist sites in real time.
 - **FN20** - If the user is logged in, THEN the system must allow the user to modify their profile data and search preferences.
