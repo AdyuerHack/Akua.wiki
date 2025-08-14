@@ -73,18 +73,20 @@ In terms of development, we will use the following technologies:
 - **US01** - The website should display interactive maps that clearly show the location of each point of interest, restaurant, and recommended activity.
 - **US02** - The web application should handle errors by providing clear and useful error messages.
 - **US03** - The web application must be consistent in all its typography, using the same font family and size hierarchy.
-- **US04** - The website should include essential information that is visible at a glance: estimated price, time required, average rating, and distance from the user's current location.
+- **US04** - The web application must be responsive to different device sizes without affecting the interactive and complete display of information.
+- **US05** - The website should include essential information that is visible at a glance: estimated price, time required, average rating, and distance from the user's current location.
 ### 3.3. Logical Database Requirements
 - **DB01** - All user profiles in the database must have a unique username to ensure data integrity and avoid duplicate accounts.
 - **DB02** - The user entity must be related to the routes entity in a 1-to-many relationship, since a user can have up to 10 routes at a time.
 - **DB03** - Users will be able to access their saved routes, as they can consult them at any time.
 - **DB04** - Passwords stored in the database must be encrypted using encryption algorithms to protect confidential user information.
+- **DB05** - The database must be backed up every 24 hours to prevent data loss in the event of a system failure.
 ### 3.4. Performance requirements
 - **PF01** - The website should load the main menu in less than 3 seconds.
 - **PF02** - If the user wants to generate a route, THEN the system should take less than 10 seconds to generate it.
 - **PF03** - If there are more than 50 simultaneous users, the system must be able to support this without the response time exceeding 4 seconds.
 - **PF04** - The system should load the home page in less than 3 seconds after logging in.
-- **PF54** - The system must display the information on the page 24/7.
+- **PF05** - The system must display the information on the page 24/7.
 
 
 ### 3.4. Constraints
