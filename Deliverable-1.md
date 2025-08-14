@@ -49,25 +49,25 @@ In terms of development, we will use the following technologies:
 
 ### 3.1. Functions
 - **FN01** - If the user is not registered, then the system must allow new users to register.
-- **FN02** - The web application should handle errors by providing clear and useful error messages.
-- **FN03** - The web application must be consistent in all its typography, using the same font family and size hierarchy.
-- **FN04** - The website should include essential information that is visible at a glance: estimated price, time required, average rating, and distance from the user's current location.
-- **FN05** - The website should display interactive maps that clearly show the location of each point of interest, restaurant, and recommended activity.
-- **FN06** - The web application should handle errors by providing clear and useful error messages.
-- **FN07** - The web application must be consistent in all its typography, using the same font family and size hierarchy.
-- **FN08** - The website should include essential information that is visible at a glance: estimated price, time required, average rating, and distance from the user's current location.
-- **FN09** - The website should display interactive maps that clearly show the location of each point of interest, restaurant, and recommended activity.
-- **FN10** - The web application should handle errors by providing clear and useful error messages.
-- **FN11** - The web application must be consistent in all its typography, using the same font family and size hierarchy.
-- **FN12** - The website should include essential information that is visible at a glance: estimated price, time required, average rating, and distance from the user's current location.
-- **FN13** - The website should display interactive maps that clearly show the location of each point of interest, restaurant, and recommended activity.
-- **FN14** - The web application should handle errors by providing clear and useful error messages.
-- **FN15** - The web application must be consistent in all its typography, using the same font family and size hierarchy.
-- **FN16** - The website should include essential information that is visible at a glance: estimated price, time required, average rating, and distance from the user's current location.
-- **FN17** - The website should display interactive maps that clearly show the location of each point of interest, restaurant, and recommended activity.
-- **FN18** - The web application should handle errors by providing clear and useful error messages.
-- **FN19** - The web application must be consistent in all its typography, using the same font family and size hierarchy.
-- **FN20** - The website should include essential information that is visible at a glance: estimated price, time required, average rating, and distance from the user's current location.
+- **FN02** - If the user attempts to register, THEN the system must require certain minimum criteria for registration. If these requirements are not met, the user will not be able to register.
+- **FN03** - If the user enters incorrect credentials during login, THEN the system should display an authentication error message.
+- **FN04** - If the user is logged in, THEN the system must allow the user to save custom routes.
+- **FN05** - If the user is logged in, THEN the system should display sites of interest depending on the user's preferences.
+- **FN06** - If the user is logged in, THEN the system should allow the user to rate the sites they have visited.
+- **FN07** - TIf the user is logged in, THEN the system should allow users to select their preferences in terms of price range and places of interest.
+- **FN08** - If the user is logged in, THEN the system should provide an AI tool that allows the user to plan their travel route using AI. The AI should provide information on routes, accommodation, and tourist attractions.
+- **FN09** - If the user performs a search, the system should filter sites by location, estimated price, type of activity, and ratings from other users.
+- **FN10** - If the user is logged in, THEN the system must allow travel routes to be modified at any time.
+- **FN11** - If the user consults a site of interest, the system should display reviews and ratings from other users.
+- **FN12** - If the user is logged in, THEN the system should use AI to show an estimate of the total cost of visiting each place.
+- **FN13** - If the user is logged in, THEN the system should allow them to save a list of places they have already visited.
+- **FN14** - If the user is logged in, THEN the system should save their profile information.
+- **FN15** - If the user is logged in, THEN the system should allow other users to view their profile.
+- **FN16** - While the user is viewing a specific location, the system could display the most recent ratings for that location.
+- **FN17** - If the user is logged in, THEN the system must allow them to log out at any time.
+- **FN18** - If the user is logged in, THEN the system should allow the user to modify or delete their ratings for sites or activities.
+- **FN19** - If the user is logged in, THEN the system could allow the user to modify the ratings and information of tourist sites in real time.
+- **FN20** - If the user is logged in, THEN the system must allow the user to modify their profile data and search preferences.
 
 ### 3.2. Usability Requirements 
 - **US01** - The website should display interactive maps that clearly show the location of each point of interest, restaurant, and recommended activity.
