@@ -16,11 +16,11 @@ First, define which questions we are going to answer in each weeklie:
 
 * Dorian Alejandro Guisao Ospina
 
-1. 
+1. I worked on the product vision board and defined some of the main functions.
 
-2.
+2. I’ll continue working on defining the main functions of the website.
 
-3.
+3. No.
 
 * Luis Alfonso Agudelo Ramirez
 
@@ -59,11 +59,11 @@ First, define which questions we are going to answer in each weeklie:
 
 * Dorian Alejandro Guisao Ospina
 
-1. 
+1. I finished defining the main requirements and started working on the usability requirements.
 
-2.
+2. I’ll wait for the team’s feedback and then finalize the definition of the usability requirements.
 
-3.
+3. The template required for defining the requirements.
 
 * Luis Alfonso Agudelo Ramirez
 
@@ -102,11 +102,11 @@ First, define which questions we are going to answer in each weeklie:
 
 * Dorian Alejandro Guisao Ospina
 
-1. 
+1. Finished the definition of all requirements.
 
-2.
+2. I’ll present the requirements to the team and wait for their feedback. We also started working with Django.
 
-3.
+3. Since Django is a new technology for me, adapting to it requires time and effort.
 
 * Luis Alfonso Agudelo Ramirez
 
@@ -145,11 +145,11 @@ First, define which questions we are going to answer in each weeklie:
 
 * Dorian Alejandro Guisao Ospina
 
-1. 
+1. I began learning Django independently and made progress on Deliverable 1.
 
-2.
+2. I'll finish the derivable 1.
 
-3.
+3. No. 
 
 * Luis Alfonso Agudelo Ramirez
 
@@ -199,7 +199,7 @@ First, define which questions we are going to answer in each weeklie:
 
 * Dorian Alejandro Guisao Ospina
 
-1. 
+1.
 
 2.
 
