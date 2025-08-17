@@ -112,7 +112,7 @@ First, define which questions we are going to answer in each weeklie:
 
 1. I helped finalize the requirements and started learning the basics of Django.
 
-2. I’ll continue practicing with Django and support the setup of the project’s first structure.
+2. I’ll continue practicing with Django.
 
 3. Getting familiar with Django is challenging because it’s new for me.
 
