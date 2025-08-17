@@ -24,11 +24,11 @@ First, define which questions we are going to answer in each weeklie:
 
 * Luis Alfonso Agudelo Ramirez
 
-1. 
+1. I contributed the definition of the product vision board and identification of the main functions.
 
-2.
+2. I’ll continue collaborating on the definition of the website’s main functions.
 
-3.
+3. None.
 
 * Julián Lara Aristizábal
 
@@ -67,11 +67,11 @@ First, define which questions we are going to answer in each weeklie:
 
 * Luis Alfonso Agudelo Ramirez
 
-1. 
+1. Worked together with Dorian on defining the main requirements of the project.
 
-2.
+2. I’ll help refine and validate the usability requirements with the team.
 
-3.
+3. 
 
 * Julián Lara Aristizábal
 
@@ -110,11 +110,11 @@ First, define which questions we are going to answer in each weeklie:
 
 * Luis Alfonso Agudelo Ramirez
 
-1. 
+1. I helped finalize the requirements and started learning the basics of Django.
 
-2.
+2. I’ll continue practicing with Django and support the setup of the project’s first structure.
 
-3.
+3. Getting familiar with Django is challenging because it’s new for me.
 
 * Julián Lara Aristizábal
 
@@ -153,11 +153,11 @@ First, define which questions we are going to answer in each weeklie:
 
 * Luis Alfonso Agudelo Ramirez
 
-1. 
+1. I worked with Deliverable 1
 
-2.
+2. I will help prepare what is necessary for the next sprint.
 
-3.
+3. None.
 
 * Julián Lara Aristizábal
 
