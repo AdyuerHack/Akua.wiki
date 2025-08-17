@@ -71,7 +71,7 @@ First, define which questions we are going to answer in each weeklie:
 
 2. I’ll help refine and validate the usability requirements with the team.
 
-3. 
+3. Awaiting feedback from the team.
 
 * Julián Lara Aristizábal
 
