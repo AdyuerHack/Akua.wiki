@@ -24,7 +24,7 @@ First, define which questions we are going to answer in each weeklie:
 
 * Luis Alfonso Agudelo Ramirez
 
-1. I contributed the definition of the product vision board and identification of the main functions.
+1. I contributed the definition of the product vision board.
 
 2. I’ll continue collaborating on the definition of the website’s main functions.
 
