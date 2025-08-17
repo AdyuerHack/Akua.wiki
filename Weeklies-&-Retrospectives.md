@@ -67,7 +67,7 @@ First, define which questions we are going to answer in each weeklie:
 
 * Luis Alfonso Agudelo Ramirez
 
-1. Worked together with Dorian on defining the main requirements of the project.
+1. Worked on defining the main requirements of the project.
 
 2. I’ll help refine and validate the usability requirements with the team.
 
