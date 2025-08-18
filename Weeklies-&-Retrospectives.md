@@ -187,9 +187,19 @@ First, define which questions we are going to answer in each weeklie:
 
 1. What should we keep doing?
 
+ - Keep contributing individually with progress and then integrating efforts as a team.
+
 2. What should we start doing?
 
+- Start ensuring that all team members contribute weekly updates, so the workload and progress are more balanced.
+- Start practicing pair programming or shared learning sessions in Django to speed up adaptation and reduce the individual learning curve.
+
+
 3. What should we avoid doing?
+
+- Avoid leaving weekly reports blank, as this creates gaps in accountability and team visibility.
+
+- Avoid delaying feedback on deliverables, since waiting too long slows progress.
 
 ---
 
